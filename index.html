@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Star Hero</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app">
+    <header class="hud">
+      <div class="brand">
+        <span class="brand-star" aria-hidden="true">✦</span>
+        <h1>Star Hero</h1>
+      </div>
+      <div class="hud-stats">
+        <div class="stat">
+          <span class="stat-label">Уровень</span>
+          <span id="level-num" class="stat-value">1</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Очки</span>
+          <span id="score-num" class="stat-value">0</span>
+        </div>
+      </div>
+      <div id="inventory" class="inventory" aria-label="Инвентарь"></div>
+      <div class="controls-hint">← → / A D — бег · Space / W / ↑ — прыжок</div>
+    </header>
+
+    <main class="stage-wrap">
+      <canvas id="game" width="960" height="540"></canvas>
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-card">
+          <p id="overlay-title" class="overlay-title">Уровень пройден</p>
+          <p id="overlay-score" class="overlay-score"></p>
+          <p id="overlay-hint" class="overlay-hint">Следующий уровень через мгновение…</p>
+        </div>
+      </div>
+      <div id="start-screen" class="overlay">
+        <div class="overlay-card start-card">
+          <p class="logo-mark">✦</p>
+          <h2>Star Hero</h2>
+          <p class="tagline">Прыгай по платформам и собирай космические частицы</p>
+          <button id="start-btn" type="button">Начать полёт</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
